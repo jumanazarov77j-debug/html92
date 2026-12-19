@@ -1,0 +1,58 @@
+.div1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;  
+}
+
+.div2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.mini-div{
+    width: 270px;
+    height: 270px;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+body{
+    background-color: aliceblue;
+}
+
+.big-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    width: 1300px;
+}
+
+section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header{
+    width: 100%;
+    height: 100px;
+    background-color: white;
+}
+
+
+.92button{
+    background-color: none;
+    border-radius: 10px;
+    border: 2px solid orange;
+    width: 150px;
+    height: 40px;
+    color: orange;
+}
